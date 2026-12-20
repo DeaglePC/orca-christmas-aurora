@@ -36,11 +36,11 @@ Requires **Orca 1.4.254 or later**. Search for **Christmas Aurora** in the commu
 
 工作区配色模拟，终端背景不透明度为 82%。实际界面随 Orca 版本和设置而异。
 
-![Workspace mockup using the theme palette and file icons at 82% terminal opacity](assets/workspace.png)
+![Workspace mockup using the theme palette and file icons at 82% terminal opacity](assets/workspace.webp)
 
 62 枚文件图标与 27 组文件夹图标，包含收起和展开两种状态。
 
-![62 snow-dusted file icons and 27 pairs of closed and open folders](assets/winter-icons.png)
+![62 snow-dusted file icons and 27 pairs of closed and open folders](assets/winter-icons.webp)
 
 ## 权限与许可 / Permissions and license
 

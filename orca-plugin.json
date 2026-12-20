@@ -1,7 +1,7 @@
 {
   "manifestVersion": 2,
   "id": "midnight-sleigh",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "name": "雪夜来信 · Christmas Aurora",
   "description": "极光映着雪夜小镇，驯鹿拉着雪橇飞过屋顶。深色主题，含动态壁纸、终端配色和 116 枚冬日图标。A dark theme with a 26-second animated wallpaper, matching terminal colors and 116 winter icons.",
   "author": { "name": "DeaglePC", "url": "https://github.com/DeaglePC" },
@@ -14,12 +14,12 @@
   },
   "screenshots": [
     {
-      "path": "assets/workspace.png",
+      "path": "assets/workspace.webp",
       "alt": "模拟工作区内，松绿色侧栏围着雪夜背景的聊天区，右侧是文件树，下方是终端。",
       "caption": "工作区配色模拟 · Workspace color preview at 82% terminal opacity"
     },
     {
-      "path": "assets/winter-icons.png",
+      "path": "assets/winter-icons.webp",
       "alt": "62 枚积雪文件图标与 27 组收起和展开的文件夹图标。",
       "caption": "冬日图标 · 62 file icons and 27 folder pairs"
     }
