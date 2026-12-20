@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "midnight-sleigh",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "name": "雪夜来信 · Christmas Aurora",
-  "description": "极光映着雪夜小镇，驯鹿拉着雪橇飞过屋顶。深色主题，含动态壁纸、终端配色和 116 枚冬日图标。A dark theme with a 26-second animated wallpaper, matching terminal colors and 116 winter icons.",
+  "description": "极光雪橇动态壁纸、终端配色和 116 枚冬日图标。在 Orca 设置中选「主机 → 本机」，搜索「背景不透明度」，将终端的值从 1 改为 0.82，按 Enter。若仍无壁纸，关闭 Orca「减少视觉效果」，打开 Windows 设置 → 个性化 → 颜色 → 透明效果。关闭设置，回到独立聊天或终端标签页。 Animated dark theme. In Orca Settings, choose Host → This computer and set terminal Background opacity to 0.82. If needed, turn off Reduce visual effects in Orca and turn on Transparency effects in Windows Settings → Personalization → Colors.",
   "author": { "name": "DeaglePC", "url": "https://github.com/DeaglePC" },
   "repository": "https://github.com/DeaglePC/orca-christmas-aurora",
   "license": "MIT",
@@ -16,7 +16,7 @@
     {
       "path": "assets/workspace.webp",
       "alt": "模拟工作区内，松绿色侧栏围着雪夜背景的聊天区，右侧是文件树，下方是终端。",
-      "caption": "工作区配色模拟 · Workspace color preview at 82% terminal opacity"
+      "caption": "工作区模拟 · 背景不透明度填 0.82 · Workspace preview with Background opacity set to 0.82"
     },
     {
       "path": "assets/winter-icons.webp",
